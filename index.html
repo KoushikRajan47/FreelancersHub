@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreelancerHub AI — Premium Freelancing Marketplace</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- LANDING PAGE -->
+  <div id="landing-page" class="page active">
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo" onclick="scrollToTop(event)">
+          <span class="logo-icon">⚡</span>
+          <span>FreelancerHub <span class="ai-badge">AI</span></span>
+        </a>
+        <div class="nav-links" id="nav-links">
+          <a href="#features">Features</a>
+          <a href="#categories">Categories</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="btn-ghost" onclick="openModal('login-modal')">Sign In</button>
+          <button class="btn-primary" onclick="openModal('register-modal')">Get Started</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme" id="landing-theme-btn">🌙</button>
+          <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-orb orb1"></div>
+        <div class="hero-orb orb2"></div>
+        <div class="hero-orb orb3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge"><span class="badge-dot"></span>AI-Powered Freelancing Platform</div>
+        <h1 class="hero-title">Find Top Talent or<br /><span class="gradient-text">Land Dream Projects</span><br />with
+          AI Precision</h1>
+        <p class="hero-subtitle">FreelancerHub AI connects world-class freelancers with ambitious clients using
+          intelligent matching, automated proposals, and smart analytics.</p>
+        <div class="hero-ctas">
+          <button class="btn-hero-primary" onclick="openModal('register-modal')">
+            Start Hiring Free <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <button class="btn-hero-secondary" onclick="openModal('register-modal')">Find Work</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-num">50K+</span><span class="stat-label">Freelancers</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><span class="stat-num">12K+</span><span class="stat-label">Projects Done</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><span class="stat-num">$2M+</span><span class="stat-label">Paid Out</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card card-float">
+          <div class="hc-header">
+            <div class="hc-avatar" style="background:linear-gradient(135deg,#2563eb,#3b82f6)">JS</div>
+            <div>
+              <div class="hc-name">James Sullivan</div>
+              <div class="hc-role">Full Stack Developer</div>
+            </div>
+            <div class="hc-badge ai">AI Match 97%</div>
+          </div>
+          <div class="hc-skills"><span class="skill-chip">React</span><span class="skill-chip">Node.js</span><span
+              class="skill-chip">TypeScript</span></div>
+          <div class="hc-footer"><span class="hc-rate">$95/hr</span>
+            <div class="hc-stars">★★★★★ <span>5.0</span></div>
+          </div>
+        </div>
+        <div class="hero-card card-float2">
+          <div class="hc-mini-title">🚀 New Project Posted</div>
+          <div class="hc-mini-text">E-commerce Platform Redesign</div>
+          <div class="hc-mini-meta">Budget: $3,000–$5,000 · 24 proposals</div>
+        </div>
+        <div class="hero-card card-float3">
+          <div class="hc-earn-label">Earnings This Month</div>
+          <div class="hc-earn-num">$8,450</div>
+          <div class="hc-earn-change">▲ 23% from last month</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-section" id="features">
+      <div class="section-container">
+        <div class="section-label">Why FreelancerHub AI?</div>
+        <h2 class="section-title">Everything you need to succeed</h2>
+        <p class="section-sub">A complete ecosystem for freelancers and clients powered by cutting-edge AI technology.
+        </p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feat-icon blue-bg">🤖</div>
+            <h3>AI Job Matching</h3>
+            <p>Our AI engine analyzes skills, past work, and preferences to deliver hyper-relevant job and talent
+              matches with up to 97% accuracy.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feat-icon green-bg">🔒</div>
+            <h3>Escrow Protection</h3>
+            <p>Secure milestone-based payments with full escrow protection ensuring both freelancers and clients are
+              always protected.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feat-icon orange-bg">📊</div>
+            <h3>Smart Analytics</h3>
+            <p>Comprehensive dashboards with real-time insights on earnings, performance trends, and market
+              opportunities.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feat-icon red-bg">⚡</div>
+            <h3>AI Proposals</h3>
+            <p>Generate personalized, winning proposals in seconds with our AI-powered proposal writer trained on
+              thousands of successful bids.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feat-icon purple-bg">💬</div>
+            <h3>Real-time Chat</h3>
+            <p>Seamless communication between clients and freelancers with file sharing, project tracking, and smart
+              replies.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feat-icon teal-bg">🏆</div>
+            <h3>Achievement System</h3>
+            <p>Earn badges, maintain streaks, and build an impressive reputation that attracts premium clients and
+              higher-paying projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section" id="categories">
+      <div class="section-container">
+        <div class="section-label">Explore Categories</div>
+        <h2 class="section-title">Browse by expertise</h2>
+        <div class="categories-grid">
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">💻</div>
+            <div class="cat-name">Development</div>
+            <div class="cat-count">8,240 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">🎨</div>
+            <div class="cat-name">Design & Creative</div>
+            <div class="cat-count">5,180 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">📈</div>
+            <div class="cat-name">Digital Marketing</div>
+            <div class="cat-count">3,920 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">✍️</div>
+            <div class="cat-name">Writing & Content</div>
+            <div class="cat-count">4,610 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">🎬</div>
+            <div class="cat-name">Video & Animation</div>
+            <div class="cat-count">2,340 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">📊</div>
+            <div class="cat-name">Data Science & AI</div>
+            <div class="cat-count">3,150 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">📱</div>
+            <div class="cat-name">Mobile Apps</div>
+            <div class="cat-count">2,780 jobs</div>
+          </div>
+          <div class="cat-card" onclick="openModal('register-modal')">
+            <div class="cat-icon">☁️</div>
+            <div class="cat-name">Cloud & DevOps</div>
+            <div class="cat-count">1,890 jobs</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing-section" id="pricing">
+      <div class="section-container">
+        <div class="section-label">Simple Pricing</div>
+        <h2 class="section-title">Choose your plan</h2>
+        <p class="section-sub">No hidden fees. Cancel anytime.</p>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-plan">Starter</div>
+            <div class="price-amount"><sup>$</sup>0<sub>/mo</sub></div>
+            <p class="price-desc">Perfect for getting started</p>
+            <ul class="price-features">
+              <li>✓ 5 proposals/month</li>
+              <li>✓ Basic profile</li>
+              <li>✓ Job browsing</li>
+              <li>✓ 10% service fee</li>
+              <li class="disabled">✗ AI matching</li>
+              <li class="disabled">✗ Priority support</li>
+            </ul>
+            <button class="btn-price" onclick="openModal('register-modal')">Get Started Free</button>
+          </div>
+          <div class="price-card featured">
+            <div class="price-badge">Most Popular</div>
+            <div class="price-plan">Professional</div>
+            <div class="price-amount"><sup>$</sup>29<sub>/mo</sub></div>
+            <p class="price-desc">For growing freelancers</p>
+            <ul class="price-features">
+              <li>✓ Unlimited proposals</li>
+              <li>✓ AI proposal generator</li>
+              <li>✓ Smart job matching</li>
+              <li>✓ 5% service fee</li>
+              <li>✓ Analytics dashboard</li>
+              <li>✓ Priority support</li>
+            </ul>
+            <button class="btn-price-featured" onclick="openModal('register-modal')">Start Free Trial</button>
+          </div>
+          <div class="price-card">
+            <div class="price-plan">Enterprise</div>
+            <div class="price-amount"><sup>$</sup>79<sub>/mo</sub></div>
+            <p class="price-desc">For agencies & power users</p>
+            <ul class="price-features">
+              <li>✓ Everything in Pro</li>
+              <li>✓ Team accounts</li>
+              <li>✓ White-label options</li>
+              <li>✓ 2% service fee</li>
+              <li>✓ Dedicated manager</li>
+              <li>✓ Custom integrations</li>
+            </ul>
+            <button class="btn-price" onclick="openModal('register-modal')">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="section-container">
+        <div class="section-label">Social Proof</div>
+        <h2 class="section-title">Loved by thousands</h2>
+        <div class="testimonials-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"FreelancerHub AI's matching algorithm found me the perfect React developer in 2
+              hours. The quality was exceptional and the process was completely seamless."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#2563eb,#60a5fa)">SM</div>
+              <div>
+                <div class="testi-name">Sarah Mitchell</div>
+                <div class="testi-role">CTO, TechVenture Inc.</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The AI proposal generator helped me win 3x more projects. My income doubled within 2
+              months. Best platform for serious freelancers who want to grow fast."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#059669,#34d399)">AK</div>
+              <div>
+                <div class="testi-name">Alex Kumar</div>
+                <div class="testi-role">Senior UX Designer</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The escrow system gives me complete peace of mind. Milestones are clear, payments are
+              instant, and the analytics show exactly how my business is growing."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#d97706,#fbbf24)">MR</div>
+              <div>
+                <div class="testi-name">Maria Rodriguez</div>
+                <div class="testi-role">Marketing Director</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="section-container about-grid">
+        <div class="about-content">
+          <div class="section-label">Our Mission</div>
+          <h2 class="section-title left">Building the future of work</h2>
+          <p>FreelancerHub AI was founded with a simple belief: talent should have no boundaries. We combine advanced AI
+            with human expertise to create the most efficient, fair, and rewarding freelancing ecosystem on the planet.
+          </p>
+          <p>Our platform serves professionals across 150+ countries, facilitating millions in transactions monthly with
+            industry-leading satisfaction rates.</p>
+          <div class="about-stats">
+            <div class="astat"><span class="astat-num">150+</span><span class="astat-label">Countries</span></div>
+            <div class="astat"><span class="astat-num">50K+</span><span class="astat-label">Freelancers</span></div>
+            <div class="astat"><span class="astat-num">4.9★</span><span class="astat-label">App Rating</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-card-icon">🌍</div>
+            <h4>Global Reach</h4>
+            <p>Connect with talent and clients from every corner of the world.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">⚡</div>
+            <h4>AI-First</h4>
+            <p>Every feature enhanced with intelligent automation and insights.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🔐</div>
+            <h4>Trusted & Safe</h4>
+            <p>Bank-grade security and verified identity for every user.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">We'd love to hear from you</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item"><span class="ci-icon">📧</span>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-val">koushikrajan47@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact-item"><span class="ci-icon">📍</span>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-val">Chennai, Tamil Nadu, India</div>
+              </div>
+            </div>
+            <div class="contact-item"><span class="ci-icon">📞</span>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-val">+91 7010411496</div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" onsubmit="submitContact(event)">
+            <div class="form-row">
+              <div class="form-group"><label>Name</label><input type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group"><label>Email</label><input type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we help?" required />
+            </div>
+            <div class="form-group"><label>Message</label><textarea rows="4" placeholder="Tell us more..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="nav-logo"><span class="logo-icon">⚡</span><span>FreelancerHub <span
+                class="ai-badge">AI</span></span></div>
+          <p>The world's most intelligent freelancing marketplace powered by AI.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">f</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="fl-col">
+            <h4>Platform</h4><a href="#">Browse Jobs</a><a href="#">Find Talent</a><a href="#">How it Works</a><a
+              href="#">Pricing</a>
+          </div>
+          <div class="fl-col">
+            <h4>Company</h4><a href="#about">About Us</a><a href="#">Blog</a><a href="#">Careers</a><a
+              href="#contact">Contact</a>
+          </div>
+          <div class="fl-col">
+            <h4>Legal</h4><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a><a
+              href="#">Security</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FreelancerHub AI. All rights reserved.</p>
+      </div>
+    </footer>
+  </div><!-- /landing-page -->
+
+
+  <!-- ===================== MODALS ===================== -->
+
+  <!-- LOGIN MODAL -->
+  <div class="modal-overlay" id="login-modal" onclick="closeModalOutside(event,'login-modal')">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('login-modal')">✕</button>
+      <div class="modal-logo">⚡ FreelancerHub <span class="ai-badge">AI</span></div>
+      <h2 class="modal-title">Welcome back</h2>
+      <p class="modal-sub">Sign in to your account</p>
+      <div class="role-tabs" id="login-tabs">
+        <button class="role-tab active" onclick="switchLoginTab('freelancer',this)">Freelancer</button>
+        <button class="role-tab" onclick="switchLoginTab('client',this)">Client</button>
+        <button class="role-tab" onclick="switchLoginTab('admin',this)">Admin</button>
+      </div>
+      <form onsubmit="handleLogin(event)" id="login-form">
+        <input type="hidden" id="login-role" value="freelancer" />
+        <div class="form-group"><label>Email Address</label><input type="email" id="login-email"
+            placeholder="you@example.com" required /></div>
+        <div class="form-group"><label>Password</label><input type="password" id="login-password"
+            placeholder="Your password" required /></div>
+        <div id="login-error" class="form-error"></div>
+        <button type="submit" class="btn-primary full-width">Sign In</button>
+      </form>
+      <p class="modal-switch">Don't have an account? <a href="#"
+          onclick="switchModal('login-modal','register-modal')">Sign up</a></p>
+      <div class="demo-credentials">
+        <div class="demo-title">Demo Credentials</div>
+        <div class="demo-row"><b>Freelancer:</b> freelancer@demo.com / demo123</div>
+        <div class="demo-row"><b>Client:</b> client@demo.com / demo123</div>
+        <div class="demo-row"><b>Admin:</b> admin@demo.com / admin123</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGISTER MODAL -->
+  <div class="modal-overlay" id="register-modal" onclick="closeModalOutside(event,'register-modal')">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('register-modal')">✕</button>
+      <div class="modal-logo">⚡ FreelancerHub <span class="ai-badge">AI</span></div>
+      <h2 class="modal-title">Create your account</h2>
+      <p class="modal-sub">Join 50,000+ professionals</p>
+      <div class="role-tabs">
+        <button class="role-tab active" onclick="switchRegTab('freelancer',this)">Freelancer</button>
+        <button class="role-tab" onclick="switchRegTab('client',this)">Client</button>
+      </div>
+      <form onsubmit="handleRegister(event)" id="register-form">
+        <input type="hidden" id="reg-role" value="freelancer" />
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" id="reg-first" placeholder="John"
+              required /></div>
+          <div class="form-group"><label>Last Name</label><input type="text" id="reg-last" placeholder="Doe" required />
+          </div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" id="reg-email"
+            placeholder="you@example.com" required /></div>
+        <div class="form-group"><label>Password</label><input type="password" id="reg-password"
+            placeholder="Min 6 characters" minlength="6" required /></div>
+        <div class="form-group" id="reg-skills-group"><label>Primary Skill / Title</label><input type="text"
+            id="reg-skill" placeholder="e.g. Full Stack Developer" /></div>
+        <div class="form-group" id="reg-company-group" style="display:none"><label>Company Name (optional)</label><input
+            type="text" id="reg-company" placeholder="e.g. Acme Corp" /></div>
+        <div id="reg-error" class="form-error"></div>
+        <button type="submit" class="btn-primary full-width">Create Account</button>
+      </form>
+      <p class="modal-switch">Already have an account? <a href="#"
+          onclick="switchModal('register-modal','login-modal')">Sign in</a></p>
+    </div>
+  </div>
+
+  <!-- POST JOB MODAL -->
+  <div class="modal-overlay" id="post-job-modal" onclick="closeModalOutside(event,'post-job-modal')">
+    <div class="modal-box wide">
+      <button class="modal-close" onclick="closeModal('post-job-modal')">✕</button>
+      <h2 class="modal-title">Post a New Job</h2>
+      <form onsubmit="submitJob(event)">
+        <div class="form-group"><label>Job Title</label><input type="text" id="job-title"
+            placeholder="e.g. Senior React Developer needed" required /></div>
+        <div class="form-row">
+          <div class="form-group"><label>Category</label>
+            <select id="job-category">
+              <option>Development</option>
+              <option>Design & Creative</option>
+              <option>Digital Marketing</option>
+              <option>Writing & Content</option>
+              <option>Video & Animation</option>
+              <option>Data Science & AI</option>
+              <option>Mobile Apps</option>
+              <option>Cloud & DevOps</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Budget Type</label>
+            <select id="job-budget-type">
+              <option>Fixed Price</option>
+              <option>Hourly Rate</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Min Budget ($)</label><input type="number" id="job-budget-min"
+              placeholder="500" min="1" required /></div>
+          <div class="form-group"><label>Max Budget ($)</label><input type="number" id="job-budget-max"
+              placeholder="2000" min="1" required /></div>
+        </div>
+        <div class="form-group"><label>Skills Required (comma separated)</label><input type="text" id="job-skills"
+            placeholder="React, Node.js, MongoDB" /></div>
+        <div class="form-group"><label>Project Deadline</label><input type="date" id="job-deadline" /></div>
+        <div class="form-group"><label>Project Description</label><textarea rows="5" id="job-desc"
+            placeholder="Describe the project in detail..." required></textarea></div>
+        <button type="submit" class="btn-primary full-width">Post Job</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PROPOSAL MODAL -->
+  <div class="modal-overlay" id="proposal-modal" onclick="closeModalOutside(event,'proposal-modal')">
+    <div class="modal-box wide">
+      <button class="modal-close" onclick="closeModal('proposal-modal')">✕</button>
+      <h2 class="modal-title">Submit Proposal</h2>
+      <div id="proposal-job-info" class="proposal-job-info"></div>
+      <form onsubmit="submitProposal(event)">
+        <div class="form-row">
+          <div class="form-group"><label>Your Bid ($)</label><input type="number" id="prop-bid" placeholder="1500"
+              required /></div>
+          <div class="form-group"><label>Delivery Time (days)</label><input type="number" id="prop-days"
+              placeholder="14" required /></div>
+        </div>
+        <div class="form-group"><label>Cover Letter</label><textarea rows="6" id="prop-letter"
+            placeholder="Describe why you're the best fit..." required></textarea></div>
+        <div class="ai-gen-box">
+          <button type="button" class="btn-ai" onclick="generateAIProposal()">✨ Generate AI Proposal</button>
+          <span class="ai-hint">Let AI write a personalized proposal for this job</span>
+        </div>
+        <input type="hidden" id="prop-job-id" />
+        <button type="submit" class="btn-primary full-width">Submit Proposal</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- REVIEW MODAL -->
+  <div class="modal-overlay" id="review-modal" onclick="closeModalOutside(event,'review-modal')">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('review-modal')">✕</button>
+      <h2 class="modal-title">Leave a Review</h2>
+      <form onsubmit="submitReview(event)">
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-rating" id="star-rating">
+            <span class="star" onclick="setRating(1)">★</span>
+            <span class="star" onclick="setRating(2)">★</span>
+            <span class="star" onclick="setRating(3)">★</span>
+            <span class="star" onclick="setRating(4)">★</span>
+            <span class="star" onclick="setRating(5)">★</span>
+          </div>
+        </div>
+        <div class="form-group"><label>Review</label><textarea rows="4" id="review-text"
+            placeholder="Share your experience..." required></textarea></div>
+        <input type="hidden" id="review-target-id" />
+        <input type="hidden" id="current-rating" value="5" />
+        <button type="submit" class="btn-primary full-width">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CHAT MODAL -->
+  <div class="modal-overlay" id="chat-modal" onclick="closeModalOutside(event,'chat-modal')">
+    <div class="modal-box wide chat-modal-box">
+      <button class="modal-close" onclick="closeModal('chat-modal')">✕</button>
+      <div class="chat-layout">
+        <div class="chat-sidebar">
+          <div class="chat-sidebar-header">Messages</div>
+          <div class="chat-list" id="chat-list"></div>
+        </div>
+        <div class="chat-main">
+          <div class="chat-header" id="chat-header">
+            <div class="chat-header-info">
+              <div class="chat-avatar-sm" id="chat-user-avatar">?</div>
+              <div>
+                <div class="chat-user-name" id="chat-user-name">Select a conversation</div>
+                <div class="chat-status" id="chat-status"><span class="online-dot"></span> Online</div>
+              </div>
+            </div>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <div class="chat-placeholder">Select a conversation to start chatting</div>
+          </div>
+          <div class="chat-input-area">
+            <button class="chat-attach-btn" onclick="showToast('File attachment ready','info')">📎</button>
+            <input type="text" class="chat-input" id="chat-input" placeholder="Type a message..."
+              onkeydown="sendMessageKey(event)" />
+            <button class="chat-send-btn" onclick="sendMessage()">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICATION MODAL -->
+  <div class="modal-overlay" id="notif-modal" onclick="closeModalOutside(event,'notif-modal')">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('notif-modal')">✕</button>
+      <h2 class="modal-title">Notifications</h2>
+      <div id="notif-list" class="notif-list"></div>
+    </div>
+  </div>
+
+
+  <!-- ===================== FREELANCER DASHBOARD ===================== -->
+  <div id="freelancer-dashboard" class="page dashboard-page">
+    <div class="dashboard-layout">
+      <aside class="sidebar" id="fl-sidebar">
+        <div class="sidebar-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="sidebar-brand-text">FreelancerHub <span class="ai-badge">AI</span></span>
+          <button class="sidebar-close-btn" onclick="toggleSidebar('fl-sidebar')">✕</button>
+        </div>
+        <div class="sidebar-user">
+          <div class="su-avatar" id="fl-avatar">FL</div>
+          <div class="su-info">
+            <div class="su-name" id="fl-username">Freelancer</div>
+            <div class="su-role">Freelancer Account</div>
+          </div>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-section">Overview</div>
+          <a class="snav-item active" onclick="showFLPanel('overview',this)" href="#"><span class="snav-icon">🏠</span>
+            Dashboard</a>
+          <a class="snav-item" onclick="showFLPanel('earnings',this)" href="#"><span class="snav-icon">💰</span>
+            Earnings</a>
+          <a class="snav-item" onclick="showFLPanel('analytics',this)" href="#"><span class="snav-icon">📊</span>
+            Analytics</a>
+          <div class="nav-section">Work</div>
+          <a class="snav-item" onclick="showFLPanel('browse-jobs',this)" href="#"><span class="snav-icon">🔍</span>
+            Browse Jobs</a>
+          <a class="snav-item" onclick="showFLPanel('proposals',this)" href="#"><span class="snav-icon">📝</span> My
+            Proposals</a>
+          <a class="snav-item" onclick="showFLPanel('active-projects',this)" href="#"><span class="snav-icon">⚡</span>
+            Active Projects</a>
+          <div class="nav-section">Profile</div>
+          <a class="snav-item" onclick="showFLPanel('portfolio',this)" href="#"><span class="snav-icon">🎨</span>
+            Portfolio</a>
+          <a class="snav-item" onclick="showFLPanel('skills',this)" href="#"><span class="snav-icon">🏆</span> Skills &
+            Badges</a>
+          <a class="snav-item" onclick="showFLPanel('reviews',this)" href="#"><span class="snav-icon">⭐</span>
+            Reviews</a>
+          <div class="nav-section">More</div>
+          <a class="snav-item" onclick="openChatModal()" href="#"><span class="snav-icon">💬</span> Messages <span
+              class="snav-badge" id="fl-msg-badge">3</span></a>
+          <a class="snav-item" onclick="showFLPanel('payments',this)" href="#"><span class="snav-icon">💳</span>
+            Payments</a>
+          <a class="snav-item" onclick="showFLPanel('settings',this)" href="#"><span class="snav-icon">⚙️</span>
+            Settings</a>
+          <a class="snav-item logout-item" onclick="logout()" href="#"><span class="snav-icon">🚪</span> Logout</a>
+        </nav>
+      </aside>
+      <main class="dashboard-main">
+        <header class="dash-topnav">
+          <div class="topnav-left">
+            <button class="sidebar-toggle-btn" onclick="toggleSidebar('fl-sidebar')">☰</button>
+            <div class="topnav-title" id="fl-panel-title">Dashboard Overview</div>
+          </div>
+          <div class="topnav-right">
+            <div class="search-box"><input type="text" placeholder="Search jobs..." id="fl-search"
+                oninput="filterJobs()" /><span class="search-icon">🔍</span></div>
+            <button class="notif-btn" onclick="openNotifications()">🔔<span class="notif-dot"
+                id="fl-notif-dot"></span></button>
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+            <div class="topnav-user" onclick="showFLPanel('settings',null)">
+              <div class="tnu-avatar" id="fl-top-avatar">FL</div>
+              <span id="fl-top-name">Freelancer</span>
+            </div>
+          </div>
+        </header>
+        <div class="dash-content" id="fl-panels">
+
+          <!-- FL OVERVIEW -->
+          <div class="panel active" id="fl-panel-overview">
+            <div class="panel-header">
+              <h2>Welcome back, <span id="fl-greet-name">Freelancer</span>! 👋</h2>
+              <button class="btn-primary sm" onclick="showFLPanel('browse-jobs',null)">Browse Jobs</button>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">💰</div>
+                <div class="sc-body">
+                  <div class="sc-label">Total Earnings</div>
+                  <div class="sc-val" id="fl-total-earn">$0</div>
+                  <div class="sc-change pos">▲ 18% this month</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">⚡</div>
+                <div class="sc-body">
+                  <div class="sc-label">Active Projects</div>
+                  <div class="sc-val" id="fl-active-proj">0</div>
+                  <div class="sc-change pos">In progress</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">✅</div>
+                <div class="sc-body">
+                  <div class="sc-label">Completed</div>
+                  <div class="sc-val" id="fl-completed">0</div>
+                  <div class="sc-change">All time</div>
+                </div>
+              </div>
+              <div class="stat-card teal">
+                <div class="sc-icon">⭐</div>
+                <div class="sc-body">
+                  <div class="sc-label">Reputation Score</div>
+                  <div class="sc-val" id="fl-rep-score">0</div>
+                  <div class="sc-change pos">Top 15%</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>🤖 AI Job Recommendations</h3><span class="refresh-btn" onclick="renderAIJobs()">↻ Refresh</span>
+              </div>
+              <div class="ai-jobs-list" id="ai-jobs-list"></div>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>🔥 Daily Streak</h3>
+                </div>
+                <div class="streak-display">
+                  <div class="streak-num" id="fl-streak">7</div>
+                  <div class="streak-label">Days Active</div>
+                </div>
+                <div class="streak-week" id="streak-week"></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>🏅 Achievements</h3>
+                </div>
+                <div class="badges-grid" id="badges-grid"></div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>📈 Earnings Overview</h3>
+              </div>
+              <div class="chart-wrap"><canvas id="fl-earnings-chart" height="200"></canvas></div>
+            </div>
+          </div>
+
+          <!-- FL EARNINGS -->
+          <div class="panel" id="fl-panel-earnings">
+            <div class="panel-header">
+              <h2>Earnings & Withdrawals</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">💵</div>
+                <div class="sc-body">
+                  <div class="sc-label">Available Balance</div>
+                  <div class="sc-val" id="fl-balance">$0</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">📥</div>
+                <div class="sc-body">
+                  <div class="sc-label">Pending Clearance</div>
+                  <div class="sc-val" id="fl-pending-earn">$0</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">📤</div>
+                <div class="sc-body">
+                  <div class="sc-label">Total Withdrawn</div>
+                  <div class="sc-val" id="fl-withdrawn">$0</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Transaction History</h3><button class="btn-primary sm" onclick="generateInvoice()">Generate
+                  Invoice</button>
+              </div>
+              <div id="fl-transactions" class="table-wrap"></div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Withdraw Funds</h3>
+              </div>
+              <form onsubmit="withdrawFunds(event)" class="withdraw-form">
+                <div class="form-row">
+                  <div class="form-group"><label>Amount ($)</label><input type="number" id="withdraw-amount"
+                      placeholder="Enter amount" min="10" /></div>
+                  <div class="form-group"><label>Method</label><select id="withdraw-method">
+                      <option>PayPal</option>
+                      <option>Bank Transfer</option>
+                      <option>Crypto</option>
+                    </select></div>
+                </div>
+                <button type="submit" class="btn-primary">Request Withdrawal</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- FL BROWSE JOBS -->
+          <div class="panel" id="fl-panel-browse-jobs">
+            <div class="panel-header">
+              <h2>Browse Jobs</h2>
+              <div class="panel-actions">
+                <select class="filter-select" id="job-filter-cat" onchange="filterJobs()">
+                  <option value="">All Categories</option>
+                  <option>Development</option>
+                  <option>Design & Creative</option>
+                  <option>Digital Marketing</option>
+                  <option>Writing & Content</option>
+                  <option>Video & Animation</option>
+                  <option>Data Science & AI</option>
+                  <option>Mobile Apps</option>
+                  <option>Cloud & DevOps</option>
+                </select>
+                <select class="filter-select" id="job-filter-budget" onchange="filterJobs()">
+                  <option value="">Any Budget</option>
+                  <option value="0-500">$0–$500</option>
+                  <option value="500-2000">$500–$2,000</option>
+                  <option value="2000-99999">$2,000+</option>
+                </select>
+              </div>
+            </div>
+            <div class="jobs-list" id="jobs-list"></div>
+          </div>
+
+          <!-- FL PROPOSALS -->
+          <div class="panel" id="fl-panel-proposals">
+            <div class="panel-header">
+              <h2>My Proposals</h2>
+            </div>
+            <div class="section-card">
+              <div id="proposals-list" class="table-wrap"></div>
+            </div>
+          </div>
+
+          <!-- FL ACTIVE PROJECTS -->
+          <div class="panel" id="fl-panel-active-projects">
+            <div class="panel-header">
+              <h2>Active Projects</h2>
+            </div>
+            <div id="fl-active-projects-list" class="projects-grid"></div>
+          </div>
+
+          <!-- FL PORTFOLIO -->
+          <div class="panel" id="fl-panel-portfolio">
+            <div class="panel-header">
+              <h2>Portfolio</h2><button class="btn-primary sm" onclick="addPortfolioItem()">+ Add Work</button>
+            </div>
+            <div class="portfolio-grid" id="portfolio-grid"></div>
+            <div class="section-card resume-section">
+              <div class="sc-head">
+                <h3>📄 Resume / CV</h3>
+              </div>
+              <div class="resume-upload">
+                <div class="resume-upload-icon">📎</div>
+                <p>Upload your resume to attract better clients</p>
+                <input type="file" id="resume-file" accept=".pdf,.doc,.docx" style="display:none"
+                  onchange="uploadResume(event)" />
+                <button class="btn-primary sm" onclick="document.getElementById('resume-file').click()">Upload
+                  Resume</button>
+                <div id="resume-status" class="resume-status"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FL SKILLS -->
+          <div class="panel" id="fl-panel-skills">
+            <div class="panel-header">
+              <h2>Skills & Achievements</h2>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>My Skills</h3><button class="btn-primary sm" onclick="addSkill()">+ Add Skill</button>
+                </div>
+                <div id="skills-list" class="skills-container"></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Skill Analytics</h3>
+                </div>
+                <div class="chart-wrap sm"><canvas id="skills-chart" height="220"></canvas></div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>All Badges</h3>
+              </div>
+              <div class="all-badges-grid" id="all-badges-grid"></div>
+            </div>
+          </div>
+
+          <!-- FL REVIEWS -->
+          <div class="panel" id="fl-panel-reviews">
+            <div class="panel-header">
+              <h2>Client Reviews</h2>
+            </div>
+            <div class="review-summary">
+              <div class="rs-score" id="fl-review-score">5.0</div>
+              <div class="rs-stars">★★★★★</div>
+              <div class="rs-count" id="fl-review-count">0 reviews</div>
+            </div>
+            <div id="fl-reviews-list" class="reviews-list"></div>
+          </div>
+
+          <!-- FL PAYMENTS -->
+          <div class="panel" id="fl-panel-payments">
+            <div class="panel-header">
+              <h2>Payment Milestones</h2>
+            </div>
+            <div id="fl-milestones" class="milestones-list"></div>
+          </div>
+
+          <!-- FL ANALYTICS -->
+          <div class="panel" id="fl-panel-analytics">
+            <div class="panel-header">
+              <h2>Analytics & Performance</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">🎯</div>
+                <div class="sc-body">
+                  <div class="sc-label">Success Rate</div>
+                  <div class="sc-val" id="fl-success-rate">0%</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">📬</div>
+                <div class="sc-body">
+                  <div class="sc-label">Total Proposals</div>
+                  <div class="sc-val" id="fl-total-props">0</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">⏱️</div>
+                <div class="sc-body">
+                  <div class="sc-label">Avg Response Time</div>
+                  <div class="sc-val">2.4h</div>
+                </div>
+              </div>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Monthly Performance</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="fl-perf-chart" height="200"></canvas></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Success Rate Trend</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="fl-success-chart" height="200"></canvas></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FL SETTINGS -->
+          <div class="panel" id="fl-panel-settings">
+            <div class="panel-header">
+              <h2>Account Settings</h2>
+            </div>
+            <div class="section-card">
+              <h3>Profile Information</h3>
+              <form onsubmit="saveSettings(event,'fl')">
+                <div class="form-row">
+                  <div class="form-group"><label>First Name</label><input type="text" id="fl-set-first" /></div>
+                  <div class="form-group"><label>Last Name</label><input type="text" id="fl-set-last" /></div>
+                </div>
+                <div class="form-group"><label>Bio / About</label><textarea rows="3" id="fl-set-bio"
+                    placeholder="Tell clients about yourself..."></textarea></div>
+                <div class="form-group"><label>Hourly Rate ($)</label><input type="number" id="fl-set-rate"
+                    placeholder="75" /></div>
+                <div class="form-group"><label>Location</label><input type="text" id="fl-set-location"
+                    placeholder="City, Country" /></div>
+                <div class="form-group"><label>Website / Portfolio URL</label><input type="url" id="fl-set-website"
+                    placeholder="https://yoursite.com" /></div>
+                <button type="submit" class="btn-primary">Save Changes</button>
+              </form>
+            </div>
+            <div class="section-card">
+              <h3>Notification Preferences</h3>
+              <div class="toggle-list">
+                <div class="toggle-item"><span>New job matches</span><label class="toggle-switch"><input type="checkbox"
+                      checked /><span class="toggle-slider"></span></label></div>
+                <div class="toggle-item"><span>Proposal updates</span><label class="toggle-switch"><input
+                      type="checkbox" checked /><span class="toggle-slider"></span></label></div>
+                <div class="toggle-item"><span>Payment notifications</span><label class="toggle-switch"><input
+                      type="checkbox" checked /><span class="toggle-slider"></span></label></div>
+                <div class="toggle-item"><span>Marketing emails</span><label class="toggle-switch"><input
+                      type="checkbox" /><span class="toggle-slider"></span></label></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+  <!-- ===================== CLIENT DASHBOARD ===================== -->
+  <div id="client-dashboard" class="page dashboard-page">
+    <div class="dashboard-layout">
+      <aside class="sidebar" id="cl-sidebar">
+        <div class="sidebar-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="sidebar-brand-text">FreelancerHub <span class="ai-badge">AI</span></span>
+          <button class="sidebar-close-btn" onclick="toggleSidebar('cl-sidebar')">✕</button>
+        </div>
+        <div class="sidebar-user">
+          <div class="su-avatar" id="cl-avatar" style="background:linear-gradient(135deg,#059669,#34d399)">CL</div>
+          <div class="su-info">
+            <div class="su-name" id="cl-username">Client</div>
+            <div class="su-role">Client Account</div>
+          </div>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-section">Overview</div>
+          <a class="snav-item active" onclick="showCLPanel('overview',this)" href="#"><span class="snav-icon">🏠</span>
+            Dashboard</a>
+          <a class="snav-item" onclick="showCLPanel('analytics',this)" href="#"><span class="snav-icon">📊</span>
+            Analytics</a>
+          <div class="nav-section">Hiring</div>
+          <a class="snav-item" onclick="showCLPanel('post-job',this)" href="#"><span class="snav-icon">➕</span> Post a
+            Job</a>
+          <a class="snav-item" onclick="showCLPanel('my-jobs',this)" href="#"><span class="snav-icon">📋</span> My
+            Jobs</a>
+          <a class="snav-item" onclick="showCLPanel('proposals',this)" href="#"><span class="snav-icon">📥</span>
+            Proposals</a>
+          <a class="snav-item" onclick="showCLPanel('find-talent',this)" href="#"><span class="snav-icon">🔍</span> Find
+            Talent</a>
+          <a class="snav-item" onclick="showCLPanel('saved',this)" href="#"><span class="snav-icon">❤️</span> Saved
+            Freelancers</a>
+          <div class="nav-section">Projects</div>
+          <a class="snav-item" onclick="showCLPanel('contracts',this)" href="#"><span class="snav-icon">⚡</span> Active
+            Contracts</a>
+          <a class="snav-item" onclick="showCLPanel('payments',this)" href="#"><span class="snav-icon">💳</span>
+            Payments</a>
+          <a class="snav-item" onclick="showCLPanel('reviews',this)" href="#"><span class="snav-icon">⭐</span> Reviews
+            Given</a>
+          <div class="nav-section">More</div>
+          <a class="snav-item" onclick="openChatModal()" href="#"><span class="snav-icon">💬</span> Messages <span
+              class="snav-badge" id="cl-msg-badge">2</span></a>
+          <a class="snav-item" onclick="showCLPanel('settings',this)" href="#"><span class="snav-icon">⚙️</span>
+            Settings</a>
+          <a class="snav-item logout-item" onclick="logout()" href="#"><span class="snav-icon">🚪</span> Logout</a>
+        </nav>
+      </aside>
+      <main class="dashboard-main">
+        <header class="dash-topnav">
+          <div class="topnav-left">
+            <button class="sidebar-toggle-btn" onclick="toggleSidebar('cl-sidebar')">☰</button>
+            <div class="topnav-title" id="cl-panel-title">Dashboard Overview</div>
+          </div>
+          <div class="topnav-right">
+            <div class="search-box"><input type="text" placeholder="Search talent..." id="cl-search"
+                oninput="searchFreelancers()" /><span class="search-icon">🔍</span></div>
+            <button class="notif-btn" onclick="openNotifications()">🔔<span class="notif-dot"
+                id="cl-notif-dot"></span></button>
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+            <div class="topnav-user" onclick="showCLPanel('settings',null)">
+              <div class="tnu-avatar" style="background:linear-gradient(135deg,#059669,#34d399)" id="cl-top-avatar">CL
+              </div>
+              <span id="cl-top-name">Client</span>
+            </div>
+          </div>
+        </header>
+        <div class="dash-content" id="cl-panels">
+
+          <!-- CL OVERVIEW -->
+          <div class="panel active" id="cl-panel-overview">
+            <div class="panel-header">
+              <h2>Welcome back, <span id="cl-greet-name">Client</span>! 👋</h2><button class="btn-primary sm"
+                onclick="showCLPanel('post-job',null)">+ Post a Job</button>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card blue">
+                <div class="sc-icon">📋</div>
+                <div class="sc-body">
+                  <div class="sc-label">Projects Posted</div>
+                  <div class="sc-val" id="cl-total-jobs">0</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">⚡</div>
+                <div class="sc-body">
+                  <div class="sc-label">Active Contracts</div>
+                  <div class="sc-val" id="cl-active-contracts">0</div>
+                </div>
+              </div>
+              <div class="stat-card green">
+                <div class="sc-icon">✅</div>
+                <div class="sc-body">
+                  <div class="sc-label">Completed</div>
+                  <div class="sc-val" id="cl-completed">0</div>
+                </div>
+              </div>
+              <div class="stat-card teal">
+                <div class="sc-icon">💸</div>
+                <div class="sc-body">
+                  <div class="sc-label">Total Spending</div>
+                  <div class="sc-val" id="cl-total-spend">$0</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>🤖 AI Recommended Freelancers</h3>
+              </div>
+              <div class="freelancers-grid" id="cl-recommended"></div>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>📊 Monthly Spending</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="cl-spend-chart" height="200"></canvas></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Hiring Performance</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="cl-hire-chart" height="200"></canvas></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CL POST JOB -->
+          <div class="panel" id="cl-panel-post-job">
+            <div class="panel-header">
+              <h2>Post a New Job</h2>
+            </div>
+            <div class="section-card">
+              <form onsubmit="submitJobFromDash(event)">
+                <div class="form-group"><label>Job Title</label><input type="text" id="dash-job-title"
+                    placeholder="e.g. Senior React Developer needed" required /></div>
+                <div class="form-row">
+                  <div class="form-group"><label>Category</label>
+                    <select id="dash-job-category">
+                      <option>Development</option>
+                      <option>Design & Creative</option>
+                      <option>Digital Marketing</option>
+                      <option>Writing & Content</option>
+                      <option>Video & Animation</option>
+                      <option>Data Science & AI</option>
+                      <option>Mobile Apps</option>
+                      <option>Cloud & DevOps</option>
+                    </select>
+                  </div>
+                  <div class="form-group"><label>Budget Type</label><select id="dash-job-budget-type">
+                      <option>Fixed Price</option>
+                      <option>Hourly Rate</option>
+                    </select></div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group"><label>Min Budget ($)</label><input type="number" id="dash-job-budget-min"
+                      placeholder="500" min="1" required /></div>
+                  <div class="form-group"><label>Max Budget ($)</label><input type="number" id="dash-job-budget-max"
+                      placeholder="2000" min="1" required /></div>
+                </div>
+                <div class="form-group"><label>Skills Required</label><input type="text" id="dash-job-skills"
+                    placeholder="React, Node.js, MongoDB" /></div>
+                <div class="form-row">
+                  <div class="form-group"><label>Deadline</label><input type="date" id="dash-job-deadline" /></div>
+                  <div class="form-group"><label>AI Budget Estimate</label>
+                    <div class="ai-pred-box" id="ai-budget-est">Fill the form to get AI estimate</div>
+                  </div>
+                </div>
+                <div class="form-group"><label>Project Description</label><textarea rows="6" id="dash-job-desc"
+                    placeholder="Describe the project in detail..." required oninput="updateAIPred()"></textarea></div>
+                <div class="form-group"><label>AI Success Prediction</label>
+                  <div class="ai-pred-box" id="ai-pred">Complete the form to see prediction</div>
+                </div>
+                <button type="submit" class="btn-primary">Post Job</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- CL MY JOBS -->
+          <div class="panel" id="cl-panel-my-jobs">
+            <div class="panel-header">
+              <h2>My Posted Jobs</h2><button class="btn-primary sm" onclick="showCLPanel('post-job',null)">+ New
+                Job</button>
+            </div>
+            <div id="cl-jobs-list" class="table-wrap"></div>
+          </div>
+
+          <!-- CL PROPOSALS -->
+          <div class="panel" id="cl-panel-proposals">
+            <div class="panel-header">
+              <h2>Received Proposals</h2>
+            </div>
+            <div id="cl-proposals-list" class="proposals-container"></div>
+          </div>
+
+          <!-- CL FIND TALENT -->
+          <div class="panel" id="cl-panel-find-talent">
+            <div class="panel-header">
+              <h2>Find Talent</h2>
+              <div class="panel-actions">
+                <input type="text" placeholder="Search by skill or name..." class="filter-input" id="talent-search"
+                  oninput="searchFreelancers()" />
+                <select class="filter-select" id="talent-filter" onchange="searchFreelancers()">
+                  <option value="">All Skills</option>
+                  <option>React</option>
+                  <option>Node.js</option>
+                  <option>Python</option>
+                  <option>Design</option>
+                  <option>Writing</option>
+                  <option>Marketing</option>
+                </select>
+              </div>
+            </div>
+            <div class="freelancers-grid" id="talent-list"></div>
+          </div>
+
+          <!-- CL SAVED -->
+          <div class="panel" id="cl-panel-saved">
+            <div class="panel-header">
+              <h2>Saved Freelancers</h2>
+            </div>
+            <div class="freelancers-grid" id="saved-list"></div>
+          </div>
+
+          <!-- CL CONTRACTS -->
+          <div class="panel" id="cl-panel-contracts">
+            <div class="panel-header">
+              <h2>Active Contracts</h2>
+            </div>
+            <div id="cl-contracts-list" class="projects-grid"></div>
+          </div>
+
+          <!-- CL PAYMENTS -->
+          <div class="panel" id="cl-panel-payments">
+            <div class="panel-header">
+              <h2>Payment Milestones</h2>
+            </div>
+            <div id="cl-milestones" class="milestones-list"></div>
+          </div>
+
+          <!-- CL REVIEWS -->
+          <div class="panel" id="cl-panel-reviews">
+            <div class="panel-header">
+              <h2>Reviews Given</h2>
+            </div>
+            <div id="cl-reviews-list" class="reviews-list"></div>
+          </div>
+
+          <!-- CL ANALYTICS -->
+          <div class="panel" id="cl-panel-analytics">
+            <div class="panel-header">
+              <h2>Budget Analytics</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">💹</div>
+                <div class="sc-body">
+                  <div class="sc-label">ROI Score</div>
+                  <div class="sc-val">87%</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">⏳</div>
+                <div class="sc-body">
+                  <div class="sc-label">Avg Project Duration</div>
+                  <div class="sc-val">18 days</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">🎯</div>
+                <div class="sc-body">
+                  <div class="sc-label">On-time Delivery</div>
+                  <div class="sc-val">92%</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Spending Breakdown by Category</h3>
+              </div>
+              <div class="chart-wrap"><canvas id="cl-breakdown-chart" height="250"></canvas></div>
+            </div>
+          </div>
+
+          <!-- CL SETTINGS -->
+          <div class="panel" id="cl-panel-settings">
+            <div class="panel-header">
+              <h2>Account Settings</h2>
+            </div>
+            <div class="section-card">
+              <h3>Company Information</h3>
+              <form onsubmit="saveSettings(event,'cl')">
+                <div class="form-row">
+                  <div class="form-group"><label>First Name</label><input type="text" id="cl-set-first" /></div>
+                  <div class="form-group"><label>Last Name</label><input type="text" id="cl-set-last" /></div>
+                </div>
+                <div class="form-group"><label>Company Name</label><input type="text" id="cl-set-company"
+                    placeholder="Acme Corp" /></div>
+                <div class="form-group"><label>Website</label><input type="url" id="cl-set-website"
+                    placeholder="https://company.com" /></div>
+                <div class="form-group"><label>Location</label><input type="text" id="cl-set-location"
+                    placeholder="City, Country" /></div>
+                <button type="submit" class="btn-primary">Save Changes</button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+  <!-- ===================== ADMIN DASHBOARD ===================== -->
+  <div id="admin-dashboard" class="page dashboard-page">
+    <div class="dashboard-layout">
+      <aside class="sidebar admin-sidebar" id="ad-sidebar">
+        <div class="sidebar-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="sidebar-brand-text">FreelancerHub <span class="ai-badge">AI</span></span>
+          <button class="sidebar-close-btn" onclick="toggleSidebar('ad-sidebar')">✕</button>
+        </div>
+        <div class="sidebar-user">
+          <div class="su-avatar" style="background:linear-gradient(135deg,#dc2626,#ef4444)">AD</div>
+          <div class="su-info">
+            <div class="su-name">Admin Panel</div>
+            <div class="su-role admin-role">Super Administrator</div>
+          </div>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-section">Overview</div>
+          <a class="snav-item active" onclick="showADPanel('overview',this)" href="#"><span class="snav-icon">🏠</span>
+            Dashboard</a>
+          <a class="snav-item" onclick="showADPanel('revenue',this)" href="#"><span class="snav-icon">💰</span>
+            Revenue</a>
+          <div class="nav-section">Management</div>
+          <a class="snav-item" onclick="showADPanel('users',this)" href="#"><span class="snav-icon">👥</span> Users</a>
+          <a class="snav-item" onclick="showADPanel('approvals',this)" href="#"><span class="snav-icon">✅</span>
+            Approvals <span class="snav-badge">5</span></a>
+          <a class="snav-item" onclick="showADPanel('jobs-mgmt',this)" href="#"><span class="snav-icon">📋</span>
+            Jobs</a>
+          <a class="snav-item" onclick="showADPanel('categories',this)" href="#"><span class="snav-icon">🏷️</span>
+            Categories</a>
+          <div class="nav-section">Security</div>
+          <a class="snav-item" onclick="showADPanel('fraud',this)" href="#"><span class="snav-icon">🛡️</span> Fraud
+            Reports <span class="snav-badge red">2</span></a>
+          <a class="snav-item" onclick="showADPanel('security',this)" href="#"><span class="snav-icon">🔒</span>
+            Security</a>
+          <div class="nav-section">Analytics</div>
+          <a class="snav-item" onclick="showADPanel('growth',this)" href="#"><span class="snav-icon">📈</span>
+            Growth</a>
+          <a class="snav-item" onclick="showADPanel('activity',this)" href="#"><span class="snav-icon">📊</span>
+            Activity</a>
+          <a class="snav-item logout-item" onclick="logout()" href="#"><span class="snav-icon">🚪</span> Logout</a>
+        </nav>
+      </aside>
+      <main class="dashboard-main">
+        <header class="dash-topnav">
+          <div class="topnav-left">
+            <button class="sidebar-toggle-btn" onclick="toggleSidebar('ad-sidebar')">☰</button>
+            <div class="topnav-title" id="ad-panel-title">Admin Dashboard</div>
+          </div>
+          <div class="topnav-right">
+            <button class="notif-btn" onclick="openNotifications()">🔔</button>
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+            <div class="topnav-user">
+              <div class="tnu-avatar" style="background:linear-gradient(135deg,#dc2626,#ef4444)">AD</div>
+              <span>Admin</span>
+            </div>
+          </div>
+        </header>
+        <div class="dash-content" id="ad-panels">
+
+          <!-- AD OVERVIEW -->
+          <div class="panel active" id="ad-panel-overview">
+            <div class="panel-header">
+              <h2>Platform Overview</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card blue">
+                <div class="sc-icon">👥</div>
+                <div class="sc-body">
+                  <div class="sc-label">Total Users</div>
+                  <div class="sc-val" id="ad-total-users">0</div>
+                  <div class="sc-change pos">▲ 12% this month</div>
+                </div>
+              </div>
+              <div class="stat-card green">
+                <div class="sc-icon">💰</div>
+                <div class="sc-body">
+                  <div class="sc-label">Platform Revenue</div>
+                  <div class="sc-val" id="ad-revenue">$0</div>
+                  <div class="sc-change pos">▲ 34% this month</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">📋</div>
+                <div class="sc-body">
+                  <div class="sc-label">Active Jobs</div>
+                  <div class="sc-val" id="ad-active-jobs">0</div>
+                </div>
+              </div>
+              <div class="stat-card teal">
+                <div class="sc-icon">🤝</div>
+                <div class="sc-body">
+                  <div class="sc-label">Contracts Completed</div>
+                  <div class="sc-val" id="ad-contracts">142</div>
+                </div>
+              </div>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Platform Growth</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="ad-growth-chart" height="200"></canvas></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Revenue Breakdown</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="ad-revenue-chart" height="200"></canvas></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AD USERS -->
+          <div class="panel" id="ad-panel-users">
+            <div class="panel-header">
+              <h2>User Management</h2>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>All Users</h3>
+                <div class="panel-actions">
+                  <input type="text" placeholder="Search users..." class="filter-input" id="user-search"
+                    oninput="searchUsers()" />
+                  <select class="filter-select" id="user-role-filter" onchange="searchUsers()">
+                    <option value="">All Roles</option>
+                    <option value="freelancer">Freelancer</option>
+                    <option value="client">Client</option>
+                  </select>
+                </div>
+              </div>
+              <div id="admin-users-table" class="table-wrap"></div>
+            </div>
+          </div>
+
+          <!-- AD APPROVALS -->
+          <div class="panel" id="ad-panel-approvals">
+            <div class="panel-header">
+              <h2>Freelancer Approvals</h2>
+            </div>
+            <div id="approvals-list" class="approvals-container"></div>
+          </div>
+
+          <!-- AD JOBS MGMT -->
+          <div class="panel" id="ad-panel-jobs-mgmt">
+            <div class="panel-header">
+              <h2>Jobs Management</h2>
+            </div>
+            <div id="admin-jobs-table" class="table-wrap"></div>
+          </div>
+
+          <!-- AD CATEGORIES -->
+          <div class="panel" id="ad-panel-categories">
+            <div class="panel-header">
+              <h2>Category Management</h2>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Categories</h3><button class="btn-primary sm" onclick="addCategory()">+ Add Category</button>
+              </div>
+              <div id="categories-list" class="categories-manage"></div>
+            </div>
+          </div>
+
+          <!-- AD FRAUD -->
+          <div class="panel" id="ad-panel-fraud">
+            <div class="panel-header">
+              <h2>Fraud Reports</h2>
+            </div>
+            <div id="fraud-reports" class="fraud-container"></div>
+          </div>
+
+          <!-- AD SECURITY -->
+          <div class="panel" id="ad-panel-security">
+            <div class="panel-header">
+              <h2>Security Reports</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">✅</div>
+                <div class="sc-body">
+                  <div class="sc-label">Verified Users</div>
+                  <div class="sc-val" id="ad-verified">0</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">⚠️</div>
+                <div class="sc-body">
+                  <div class="sc-label">Suspicious Activity</div>
+                  <div class="sc-val">3</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">🔐</div>
+                <div class="sc-body">
+                  <div class="sc-label">2FA Enabled</div>
+                  <div class="sc-val">68%</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Recent Security Events</h3>
+              </div>
+              <div id="security-events" class="table-wrap"></div>
+            </div>
+          </div>
+
+          <!-- AD REVENUE -->
+          <div class="panel" id="ad-panel-revenue">
+            <div class="panel-header">
+              <h2>Revenue Analytics</h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card green">
+                <div class="sc-icon">💰</div>
+                <div class="sc-body">
+                  <div class="sc-label">Monthly Revenue</div>
+                  <div class="sc-val">$24,500</div>
+                  <div class="sc-change pos">▲ 18%</div>
+                </div>
+              </div>
+              <div class="stat-card blue">
+                <div class="sc-icon">📊</div>
+                <div class="sc-body">
+                  <div class="sc-label">Avg Transaction</div>
+                  <div class="sc-val">$1,240</div>
+                </div>
+              </div>
+              <div class="stat-card orange">
+                <div class="sc-icon">🔄</div>
+                <div class="sc-body">
+                  <div class="sc-label">Transactions</div>
+                  <div class="sc-val">847</div>
+                </div>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Revenue Over Time</h3>
+              </div>
+              <div class="chart-wrap"><canvas id="ad-rev-time-chart" height="220"></canvas></div>
+            </div>
+          </div>
+
+          <!-- AD GROWTH -->
+          <div class="panel" id="ad-panel-growth">
+            <div class="panel-header">
+              <h2>Platform Growth Metrics</h2>
+            </div>
+            <div class="two-col">
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>User Registrations</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="ad-reg-chart" height="200"></canvas></div>
+              </div>
+              <div class="section-card">
+                <div class="sc-head">
+                  <h3>Job Postings</h3>
+                </div>
+                <div class="chart-wrap"><canvas id="ad-jobs-chart" height="200"></canvas></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AD ACTIVITY -->
+          <div class="panel" id="ad-panel-activity">
+            <div class="panel-header">
+              <h2>User Activity Analytics</h2>
+            </div>
+            <div class="section-card">
+              <div class="sc-head">
+                <h3>Activity Log</h3>
+              </div>
+              <div id="activity-log" class="table-wrap"></div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
